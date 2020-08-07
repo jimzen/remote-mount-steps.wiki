@@ -12,8 +12,12 @@ Prepare:
 First, need to setup storage for ISO using targetcli:
 in backstores:
     create iso1 /root/ubuntu-18.04.4-live-server-amd64.iso
-   create iqn.2020-08.zenlayer.com.target01
-  /iscsi/iqn.20...t01/tpg1/luns> create /backstores/fileio/iso1
+
+in iscsi:   create iqn.2020-08.zenlayer.com.target01
+   in acl   create iqn.2020-08.zenlayer.com.initiator1
+   in lun /iscsi/iqn.20...t01/tpg1/luns> create /backstores/fileio/iso1
+   in portals delete ip_address=0.0.0.0 ip_port=326 to remove old one and create a specific one create 12.xxx.xxx.xx
+
 
 /> ls
 o- / ........................................................................................................... [...]
@@ -35,4 +39,7 @@ o- / ...........................................................................
   |       o- 0.0.0.0:3260 ....................................................................................... [OK]
   o- loopback ........................................................................................... [Targets: 0]
   o- vhost .............................................................................................. [Targets: 0
+
+in targetcli 'saveconfig'
+back in host to enable the iSCSI
 
