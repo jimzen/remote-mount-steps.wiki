@@ -7,7 +7,7 @@ There are different remote boot. Normally via PXE might be easier. Just want to 
 
 Prepare:
 * download one ubuntu iso image
-* install 
+* install targetcli-fb
 
 First, need to setup storage for ISO using targetcli:
 in backstores:
