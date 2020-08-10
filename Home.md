@@ -44,3 +44,8 @@ in targetcli 'saveconfig'
 back in host to enable the iSCSI:
    'service target start'
 
+
+(netstat -a)
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 xxx-Virtua:iscsi-target 0.0.0.0:*               LISTEN     
