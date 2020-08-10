@@ -41,5 +41,6 @@ o- / ...........................................................................
   o- vhost .............................................................................................. [Targets: 0
 
 in targetcli 'saveconfig'
-back in host to enable the iSCSI
+back in host to enable the iSCSI:
+   'service target start'
 
